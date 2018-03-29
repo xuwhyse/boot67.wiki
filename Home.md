@@ -8,7 +8,7 @@
 
 静态代码规范检查工具sonar插件
 
-* [IntelliJ IDEA sonar plugin](http://doc.hz.netease.com/pages/viewpage.action?pageId=98734028)
+* [IntelliJ IDEA sonar plugin]
 
 规范维护流程
 
@@ -19,12 +19,12 @@
 * 新增的条目，发送增量邮件广播全员
 
 ## 技术方案规范
-* [技术方案编写规范&模板](https://g.hz.netease.com/cloudmusic/standards/blob/master/design/technicalscheme.md)
+* [技术方案编写规范&模板]
 
 ## 设计原则（拟）
-* [原则篇](design/principle.md)
+* [原则篇](https://github.com/xuwhyse/boot67/wiki/%E5%8E%9F%E5%88%99%E7%AF%87)
 * [监控篇](design/mirror.md)
 
-## [git流程（拟）](http://doc.hz.netease.com/pages/viewpage.action?pageId=93260494)
+## [git流程（拟）]()
 * feature流程
 * hotfix流程

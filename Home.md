@@ -1,9 +1,9 @@
 ## 编程规范
-* [基础篇](coding/foundation.md)
-* [实践篇](coding/practice.md)
+* [基础篇](https://github.com/xuwhyse/boot67/wiki/%E5%9F%BA%E7%A1%80%E7%AF%87)
+* [实践篇](https://github.com/xuwhyse/boot67/wiki/%E5%AE%9E%E8%B7%B5%E7%AF%87)
 * [工程篇](https://github.com/xuwhyse/boot67/wiki/%E5%B7%A5%E7%A8%8B%E7%AF%87)
-* [数据库篇](coding/database.md)
-* [API篇](coding/api.md)
+* [数据库篇](https://github.com/xuwhyse/boot67/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%AF%87)
+* [API篇](https://github.com/xuwhyse/boot67/wiki/api%E7%AF%87)
 * [日志篇](coding/log.md)
 
 静态代码规范检查工具sonar插件

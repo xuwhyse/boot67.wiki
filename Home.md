@@ -1,7 +1,7 @@
 ## 编程规范
 * [基础篇](coding/foundation.md)
 * [实践篇](coding/practice.md)
-* [工程篇](coding/project.md)
+* [工程篇](https://github.com/xuwhyse/boot67/wiki/%E5%B7%A5%E7%A8%8B%E7%AF%87)
 * [数据库篇](coding/database.md)
 * [API篇](coding/api.md)
 * [日志篇](coding/log.md)

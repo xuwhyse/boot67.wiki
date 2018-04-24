@@ -21,10 +21,6 @@
 **【推荐】**url全部采用小写单词，除最后一个单词使用动词，其他使用名词，`api/模块名/[资源名][/...]/动词/[version]` 不允许使用占位符；
     
 
-*正例*：GET: `/api/pms/privilege/get`  GET: `/api/ad/get/v1`
-
-*反例*: GET: `/api/user/detail/{userId}`
-
 ---
 
 **【强制】**对客户端/前端的**入参**全小写，单词之间用下划线分隔。
@@ -93,29 +89,3 @@
 	* @deprecated since version x.x.x
 	* 说明替代方法，使用@link标注	
 	
-*正例*
-
-	/**
-	 * 类描述，适用说明等
-	 * @author a (可以多行写多个)
-	 * @author b
-	 */
-	public interface FoobarRpcService {
-	
-	    /**
-	     * 方法说明，注意事项
-	     * @param id 参数说明
-	     * @return 返回值说明
-	     * <p>异常码说明</p>
-	     * <strong>PARAM_ERROR(异常码)</strong>：异常描述   推荐处理
-	     */
-	    RpcResult<FoobarDto> getFoobar(Integer id);
-	    
-	    /**
-	     * @deprecated since 1.2
-	     *  Replaced by {@link #getFoobar(int)}
-	     */
-	    @Deprecated
-	    RpcResult<FoobarDto> foobar(Integer id, Long uid);
-	
-	}
